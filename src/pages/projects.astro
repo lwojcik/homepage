@@ -10,24 +10,32 @@ import ProjectCard from "../components/ProjectCard.astro";
 >
   <h1>Projects</h1>
   <p class="tagline">
-    Fun things I’ve built and look after - usually software, online tools and
-    occasional translation works.
+    Fun things I’ve built and look after - software projects, online tools and
+    solutions to problems I encountered in my development work.
   </p>
   <div class="cards">
     <ProjectCard
       i={1}
       external
       href="https://www.npmjs.com/~lwojcik"
-      title="Packages on npm"
-      text="JavaScript / TypeScript libraries I publish and maintain."
+      title="npm packages"
+      text="JavaScript libraries and utilities I developed while working on my personal projects."
       tags={["npm", "Libraries", "JavaScript", "TypeScript"]}
     />
     <ProjectCard
       i={2}
       external
+      href="https://galaxy.ansible.com/ui/standalone/namespaces/29608/"
+      title="Ansible roles"
+      text="Reusable roles I use and maintain, mostly for Debian server administration."
+      tags={["Ansible", "Debian", "Automation"]}
+    />
+    <ProjectCard
+      i={3}
+      external
       href="https://github.com/lwojcik/"
       title="Open source on GitHub"
-      text="Reusable tools, AI skills, experiments and contributions, all in one place."
+      text="Various bits of code, AI skills, experiments, contributions."
       tags={["Open source", "AI skills", "GitHub"]}
     />
   </div>
